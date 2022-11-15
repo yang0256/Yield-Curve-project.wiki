@@ -5,9 +5,12 @@ This is the GitHub repository for BISI course CST2105. Any coding files, dataset
 Dataset used:
 * [Treasury constant maturity](https://fred.stlouisfed.org/categories/115)
 * [Michigan Inflation Expectation](https://fred.stlouisfed.org/series/MICH)
+* [Imports of Goods and Services](https://fred.stlouisfed.org/series/IMPGS)
 
 Paper Theory:
-https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/
+If we raise our policy interest rate, people might expect inflation to fall. 
+If we lower it, people might expect inflation to rise [Bank of Canada](https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/)
+
  
 Course Website
 Visit [here](https://www.algonquincollege.com/sat/program/business-intelligence-system-infrastructure/)
