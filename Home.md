@@ -4,6 +4,7 @@ This is the GitHub repository for BISI course CST2105. Any coding files, dataset
 
 Dataset used:
 https://fred.stlouisfed.org/categories/115
+[Michigan Inflation Expectation](https://fred.stlouisfed.org/series/MICH)
 
 Paper Theory:
 https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/
