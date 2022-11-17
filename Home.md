@@ -9,9 +9,7 @@ Dataset used:
 
 Hypothesis:
 * [Yield Curves](https://medium.com/@sarit-maitra/pca-monte-carlo-simulation-for-vasicek-interest-rate-model-9522858cc89d)
-* [Bank of Canada](https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/)
-Bank of Canada: If we raise our policy interest rate, people might expect inflation to fall. 
-If we lower it, people might expect inflation to rise 
+* [Bank of Canada](https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/) If we raise our policy interest rate, people might expect inflation to fall. If we lower it, people might expect inflation to rise 
 * CORRELATION ANALYSIS between Internation Trade and Inflation [1981](https://www.nber.org/papers/w0713)
 
 Machine learning:
