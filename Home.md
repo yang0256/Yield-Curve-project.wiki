@@ -9,6 +9,7 @@ Dataset used:
 * [Bank of Canada](https://www.bankofcanada.ca/2021/04/understanding-how-monetary-policy-works/)
 * CORRELATION ANALYSIS between Internation Trade and Inflation [1981](https://www.nber.org/papers/w0713)
 * [Imports of Goods and Services](https://fred.stlouisfed.org/series/IMPGS)
+* [Linear Regression](https://medium.com/swlh/linear-regression-machine-learning-in-python-227f062bd07c)
 
 Bank of Canada: If we raise our policy interest rate, people might expect inflation to fall. 
 If we lower it, people might expect inflation to rise 
