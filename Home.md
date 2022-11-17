@@ -5,7 +5,8 @@ This is the GitHub repository for BISI course CST2105. Any coding files, dataset
 Dataset used:
 * [Treasury constant maturity](https://fred.stlouisfed.org/categories/115)
 * [Michigan Inflation Expectation](https://fred.stlouisfed.org/series/MICH)
-* [Imports of Goods and Services](https://fred.stlouisfed.org/series/IMPGS)
+* [Imports of Goods and Services US](https://fred.stlouisfed.org/series/IMPGS)
+* [Imports of Goods and Services the world] (https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?end=2021&start=2021&view=map)
 
 Hypothesis:
 * [Yield Curves](https://medium.com/@sarit-maitra/pca-monte-carlo-simulation-for-vasicek-interest-rate-model-9522858cc89d)
