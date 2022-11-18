@@ -7,6 +7,7 @@ Dataset used:
 * [Michigan Inflation Expectation](https://fred.stlouisfed.org/series/MICH)
 * [Imports of Goods and Services US](https://fred.stlouisfed.org/series/IMPGS)
 * [Imports of Goods and Services the world](https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?end=2021&start=2021&view=map)
+* [US-China Trade War Tariffs](https://www.piie.com/research/piie-charts/us-china-trade-war-tariffs-date-chart#:~:text=Average%20US%20tariffs%20on%20Chinese%20exports%20remain%20elevated,trade%20%28measured%20in%20terms%20of%202017%20import%20levels%29.)
 
 Hypothesis:
 * [Yield Curves](https://medium.com/@sarit-maitra/pca-monte-carlo-simulation-for-vasicek-interest-rate-model-9522858cc89d)
