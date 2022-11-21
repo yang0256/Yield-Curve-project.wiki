@@ -17,9 +17,9 @@ Hypothesis:
 * CORRELATION ANALYSIS between Internation Trade and Inflation [1981](https://www.nber.org/papers/w0713)
 
 Plotting & Machine learning:
+* [2D Plotting](https://clinthoward.github.io/portfolio/2017/08/19/Rates-Simulations/)
 * [3D plotting](https://pieriantraining.com/visualizing-historical-yield-curves-with-plotly-and-python/)
 * [Linear Regression](https://medium.com/swlh/linear-regression-machine-learning-in-python-227f062bd07c)
-* [Plotting](https://clinthoward.github.io/portfolio/2017/08/19/Rates-Simulations/)
 
 
  
