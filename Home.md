@@ -8,13 +8,13 @@ Forecasting process involves the following processes:
 
 2)The datasets gathered and explored to better understand the variables and the relationship between them through summary statistics and PowerBI visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
  
-3)Selecting Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models.
+3)Selecting Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models, which suit well for time series forecasting.
 
 4)Using & Evaluating two Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
 
 
 
-Dataset considered:
+Datasets considered:
 * [Treasury constant maturity](https://fred.stlouisfed.org/categories/115)
 * [US inflation:Consumer Price Index for All Urban Consumers](https://fred.stlouisfed.org/tags/series?t=inflation)
 * [US Producer Price Index](https://www.bls.gov/ppi/databases/)
