@@ -9,7 +9,7 @@ Forecasting process involves the following processes:
  
 3)Selecting Models: Once the dataset is adequately manipulated, an appropriate model is determined based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare two potential models for forecasting requirements.
 
-4) Using & Evaluating the Selected Model: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
+4)Using & Evaluating the Selected Model: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
 
 
 
