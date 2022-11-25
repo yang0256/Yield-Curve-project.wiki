@@ -1,19 +1,20 @@
-Welcome to the Yield Curve forecasting project in BISI course CST2105
+Welcome to the Yield Curve forecasting project in BISI course [CST2105 ](https://www.algonquincollege.com/sat/program/business-intelligence-system-infrastructure/)
+
 Any coding files, dataset and relevant files will be posted in this GitHub repository.
 
 Forecasting process involves the following processes:
 
 1)Problem Definition:  individual and organization can utilize the prediction to measure the risk and financially prepare for interest rate change in the future.
 
-2)Information Gathering and Exploration:  the datasets to better understand the variables and the relationship between them through summary statistics and various visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
+2)The datasets gathered and explored to better understand the variables and the relationship between them through summary statistics and PowerBI visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
  
-3)Selecting Models: Once the dataset is adequately manipulated, an appropriate model is determined based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare two potential models for forecasting requirements.
+3)Selecting Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models.
 
-4)Using & Evaluating the Selected Model: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
+4)Using & Evaluating two Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
 
 
 
-Dataset used:
+Dataset considered:
 * [Treasury constant maturity](https://fred.stlouisfed.org/categories/115)
 * [US inflation:Consumer Price Index for All Urban Consumers](https://fred.stlouisfed.org/tags/series?t=inflation)
 * [US Producer Price Index](https://www.bls.gov/ppi/databases/)
@@ -34,8 +35,6 @@ Plotting & Machine learning:
 
 
  
-Course Website
-Visit [here](https://www.algonquincollege.com/sat/program/business-intelligence-system-infrastructure/)
 
  
 
