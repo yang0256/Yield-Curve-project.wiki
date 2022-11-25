@@ -1,5 +1,16 @@
-Welcome to the Yield Curve study project under CST2105
-This is the GitHub repository for BISI course CST2105. Any coding files, dataset and relevant files will be here.
+Welcome to the Yield Curve forecasting project in BISI course CST2105
+Any coding files, dataset and relevant files will be posted in this GitHub repository.
+
+Forecasting process involves the following processes:
+
+1)Problem Definition:  individual and organization can utilize the prediction to measure the risk and financially prepare for interest rate change in the future.
+
+2)Information Gathering and Exploration:  the datasets to better understand the variables and the relationship between them through summary statistics and various visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
+ 
+3)Selecting Models: Once the dataset is adequately manipulated, an appropriate model is determined based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare two potential models for forecasting requirements.
+
+4) Using & Evaluating the Selected Model: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
+
 
 
 Dataset used:
