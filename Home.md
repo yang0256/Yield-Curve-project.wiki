@@ -1,16 +1,14 @@
-Welcome to the Yield Curve forecasting project in BISI course [CST2105 ](https://www.algonquincollege.com/sat/program/business-intelligence-system-infrastructure/)
+Welcome to the Yield Curve forecasting project in BISI course [CST2105 ](https://www.algonquincollege.com/sat/program/business-intelligence-system-infrastructure/). Any coding files, dataset and relevant files will be posted in this GitHub repository.
 
-Any coding files, dataset and relevant files will be posted in this GitHub repository.
+Steps of project:
 
-Forecasting process involves the following processes:
+1) Define the problem: What Is a Yield Curve? A yield curve is a line that plots yields (interest rates) of bonds having equal credit quality but differing [maturity dates]. The slope of the yield curve gives an idea of future interest rate changes and economic activity. Investors can use the yield curve to make predictions on where the economy might be headed and use this information to make their investment decisions. If the bond yield curve indicates an economic slowdown might be on the horizon, investors might move their money into defensive assets that traditionally do well during recessionary times, such as consumer staples. If the yield curve becomes steep, this might be a sign of future inflation. In this scenario, investors might avoid long-term bonds with a yield that will erode against increased prices.
 
-1)Problem Definition:  individual and organization can utilize the prediction to measure the risk and financially prepare for interest rate change in the future.
-
-2)The datasets gathered and explored to better understand the variables and the relationship between them through summary statistics and PowerBI visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
+2) Gather and explore the datasets to better understand the variables and the relationship between them through summary statistics and PowerBI /Tableau visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
  
-3)Selecting Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models, which suit well for time series forecasting.
+3) Select Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models, which suit well for time series forecasting. Python with ML library.
 
-4)Using & Evaluating two Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available.
+4) Use and evalue Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available. Python with ML library.
 
 
 
