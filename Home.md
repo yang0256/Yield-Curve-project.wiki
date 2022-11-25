@@ -10,6 +10,8 @@ Steps of project:
 
 4) Use and evalue Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available. Python with ML library.
 
+5) correlation study with inflation and international trade
+
 
 
 Datasets considered:
