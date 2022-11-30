@@ -6,7 +6,12 @@ Steps of project:
 
 2) Gather and explore the datasets to better understand the variables and the relationship between them through summary statistics and PowerBI /Tableau visualization techniques while also making it easy to spot anomalies, understand insights, test hypotheses, and verify assumptions within the dataset.
  
-3) Select Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models, which suit well for time series forecasting. Python with ML library.
+3) Select Models: the datasets transformed, based on the availability of historical data, the type of the dataset, the magnitude of the relationship between the explanatory and forecast variable, and the use case of the forecast. 
+
+Facebook Prophet prediction model: Forecasting systems that have a seasonal component Testing different time series forecasting methods. Strengths:
+Robust to outliers and missing data/Built in methods to deal with shifts in the time series trend/Ability to easily add additional regressors to the model. / Built in methods to handle hyper parameter tuning and cross validation. Works best with several periods of historical data that has a strong seasonal component.
+
+I will also Compare Autoregressive integrated moving average (ARIMA) models and neural network RNNs and LSTM models, which suit well for time series forecasting. Python with ML library.
 
 4) Use and evalue Models: Once the model and its parameters are established, forecasts are then generated, and the model performance is evaluated once the results are available. Python with ML library.
 
